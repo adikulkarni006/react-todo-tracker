@@ -1,0 +1,163 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+
+/* chatgpt  */
+
+/* Main container */
+.todo-container {
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+}
+
+/* Input field */
+.todo-input {
+  width: 90%;
+  padding: 20px;
+  font-size: 20px;
+  border-radius: 6px;
+  border-color: #492b7c;
+  color: #ed8a0a;
+;
+  border: 2px solid #ddd;
+  outline: none;
+  margin-bottom: 15px;
+}
+.todo-input:focus {
+  border-color: #4cafef;
+}
+
+/* Generic button */
+.todo-btn {
+  padding: 8px 14px;
+  margin: 5px 0;
+  font-size: 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #492b7c;
+  color: white;
+  transition: background-color 0.2s ease;
+}
+.todo-btn:hover {
+  background-color: #242424;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #492b7c;
+  margin-right: 15px;
+}
+.delete-btn:hover {
+  background-color: #242424;
+}
+
+/* Done button */
+.done-btn {
+  background-color: #4caf50;
+}
+.done-btn:hover {
+  background-color: #3b8e3e;
+}
+
+/* List styles */
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.todo-text.done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+h3 {
+  color: #ed8a0a;
+}
+
+h2 {
+  color: #f6d912;
+}
+
+span {
+  color: #fff29c;
+}
